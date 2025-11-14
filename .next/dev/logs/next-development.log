@@ -1,0 +1,15 @@
+[00:00:12.801] Server  LOG     
+[00:00:12.802] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:12.802] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:12.804] Server  LOG        	- include was updated to add '.next\dev/types/**/*.ts'
+[00:00:12.805] Server  LOG        	- include was updated to add '.next\dev/types/**/*.ts'
+[00:00:12.805] Server  LOG     
+[00:00:16.757] Server  LOG      ✓ Ready in 16.3s
+[00:02:09.290] Server  LOG      ○ Compiling / ...
+[00:02:21.657] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:48.041] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'C:\Users\vishn\OneDrive\Desktop\Fefd_check\Fefd_Pro-27a\app'
+[00:07:48.048] Server  ERROR    ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir 'C:\Users\vishn\OneDrive\Desktop\Fefd_check\Fefd_Pro-27a\app'
+[00:07:48.051] Server  ERROR    ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir 'C:\Users\vishn\OneDrive\Desktop\Fefd_check\Fefd_Pro-27a\app'
+[00:23:10.071] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'C:\Users\vishn\OneDrive\Desktop\Fefd_check\Fefd_Pro-27a\app'
+[00:23:10.093] Server  ERROR   Error: ENOENT: no such file or directory, scandir 'C:\Users\vishn\OneDrive\Desktop\Fefd_check\Fefd_Pro-27a\app'
